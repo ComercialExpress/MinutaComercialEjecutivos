@@ -2581,5 +2581,40 @@
     "sucursal": "CHILLÁN EL ROBLE",
     "categoria": "mala",
     "origen": "OTROS"
+  },
+  {
+    "fecha": "2026-12-01",
+    "mes": "2026-12",
+    "sucursal": "TALCA CENTRO",
+    "categoria": "mala",
+    "origen": "BUENA ATENCIÓN"
+  },
+  {
+    "fecha": "2026-12-02",
+    "mes": "2026-12",
+    "sucursal": "TALCA CENTRO",
+    "categoria": "mala",
+    "origen": "OTROS"
+  },
+  {
+    "fecha": "2026-12-09",
+    "mes": "2026-12",
+    "sucursal": "LINARES INDEPENDENCIA",
+    "categoria": "mala",
+    "origen": "ERROR DE EVALUACIÓN"
+  },
+  {
+    "fecha": "2026-12-09",
+    "mes": "2026-12",
+    "sucursal": "LINARES INDEPENDENCIA",
+    "categoria": "mala",
+    "origen": "OTROS"
+  },
+  {
+    "fecha": "2026-12-09",
+    "mes": "2026-12",
+    "sucursal": "LINARES INDEPENDENCIA",
+    "categoria": "neutra",
+    "origen": "ERROR DE EVALUACIÓN"
   }
 ]
