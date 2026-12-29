@@ -2693,5 +2693,12 @@
     "sucursal": "TALCA CENTRO",
     "categoria": "mala",
     "origen": "BUENA ATENCIÓN"
+  },
+  {
+    "fecha": "2026-12-24",
+    "mes": "2026-12",
+    "sucursal": "MALL ARAUCO CHILLÁN",
+    "categoria": "mala",
+    "origen": "COBERTURA"
   }
 ]
